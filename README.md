@@ -1,6 +1,10 @@
 # smile-prompt
 消灭提示词，快速调用提示词库，让Ai使用更高效
 
+## 技术支持
+
+[cvinner@qq.com](mailto:cvinner@qq.com)
+
 ## ✨ 特性
 
 ### 🎯 核心功能
